@@ -57,3 +57,6 @@ The API will be available at `http://localhost:8000`. You can test the endpoints
 ## API Endpoints
 
 - `POST /api/chat`: Accepts a list of messages and returns the AI's response, performing web searches if necessary.
+
+## Demo
+https://chat-bot-ui-master.vercel.app/
